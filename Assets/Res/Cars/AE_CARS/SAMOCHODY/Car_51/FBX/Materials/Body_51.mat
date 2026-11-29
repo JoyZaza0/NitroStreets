@@ -124,8 +124,8 @@ Material:
     - _XRMotionVectorsPass: 1
     - _ZWrite: 1
     m_Colors:
-    - _BaseColor: {r: 0.15272677, g: 0.43801585, b: 0.8308824, a: 1}
-    - _Color: {r: 0.1527268, g: 0.43801588, b: 0.8308824, a: 1}
+    - _BaseColor: {r: 0.15272644, g: 0.4380155, b: 0.8308824, a: 1}
+    - _Color: {r: 0.15272644, g: 0.4380155, b: 0.8308824, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _ReflectColor: {r: 0.39608562, g: 0.5901966, b: 0.8161765, a: 0.5019608}
     - _SpecColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}

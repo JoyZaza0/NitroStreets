@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: e899e1be1514c854c8ed47c3fdf10cdb, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 22cf6a0158642a0448630cffed0c36ee, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -58861,13 +58861,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1704923850}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.068015225, z: -0, w: -0.9976843}
+  m_LocalRotation: {x: 0, y: 0.19936797, z: -0, w: -0.9799248}
   m_LocalPosition: {x: 0.52, y: 0.8, z: 0.84}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 352.2, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 337, z: 0}
 --- !u!1 &1707119106
 GameObject:
   m_ObjectHideFlags: 0
@@ -61528,13 +61528,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1778845868}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.00928841, y: 0.87740016, z: -0.017000893, w: 0.47936794}
-  m_LocalPosition: {x: -3.9100003, y: 1.7406774, z: 4.66}
+  m_LocalRotation: {x: -0.015231083, y: 0.8959566, z: 0.030817753, w: 0.44280937}
+  m_LocalPosition: {x: -3.54, y: 1.51, z: 4.64}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 2.22, y: 122.7, z: 0}
+  m_LocalEulerAnglesHint: {x: -3.94, y: 127.4, z: 0}
 --- !u!114 &1778845873
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -114200,7 +114200,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7984803251211437300}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.66000164, z: 0, w: 0.75126415}
+  m_LocalRotation: {x: 0, y: 0.5482932, z: 0, w: 0.83628625}
   m_LocalPosition: {x: 0, y: 3.65, z: 0.6000001}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -114226,7 +114226,7 @@ Transform:
   - {fileID: 2046785702}
   - {fileID: 1123517334}
   m_Father: {fileID: 543450652737476611}
-  m_LocalEulerAnglesHint: {x: 0, y: 82.6, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 66.5, z: 0}
 --- !u!33 &7542848108951605535
 MeshFilter:
   m_ObjectHideFlags: 0

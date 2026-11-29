@@ -44,11 +44,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 012d0bb8770151e43bf15ccef88f4a3b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NitroStreets.Ads.AdMobManager
-  useTestAds: 1
+  useTestAds: 0
   simulateInEditorWithoutSdk: 1
-  androidBannerId: ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX
-  androidInterstitialId: ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX
-  androidRewardedId: ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX
+  androidBannerId: ca-app-pub-9200475565871138/5866431467
+  androidInterstitialId: ca-app-pub-9200475565871138/8384783590
+  androidRewardedId: ca-app-pub-9200475565871138/4553349791
   iosBannerId: ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX
   iosInterstitialId: ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX
   iosRewardedId: ca-app-pub-XXXXXXXXXXXXXXXX/XXXXXXXXXX

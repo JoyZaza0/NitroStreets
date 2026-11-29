@@ -25,19 +25,16 @@ namespace ALIyerEdon
         // Start is called before the first frame update
         void Start()
         {
-            colorID = PlayerPrefs.GetInt("CarColor" + carID.ToString());
-
-            GetComponent<MeshRenderer>().materials[materialIndex]
-                .color = colors[colorID];
-                
-            /*
-            if(randomColor)
+            if (randomColor)
             {
-                int random = (int)(Random.Range(0, 6f));
+                int random = Random.Range(0, colors.Length);
+                GetComponent<MeshRenderer>().materials[materialIndex].color = colors[random];
+                return;
+            }
 
-                GetComponent<MeshRenderer>().materials[materialIndex]
-                            .color = colors[random];
-            }*/
+            colorID = PlayerPrefs.GetInt("CarColor" + carID.ToString());
+            GetComponent<MeshRenderer>().materials[materialIndex].color = colors[colorID];
+
         }
 
         public void Change_Color(int colorID)

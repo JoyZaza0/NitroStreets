@@ -51628,6 +51628,150 @@ PrefabInstance:
       value: Race_Manager
       objectReference: {fileID: 0}
     - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: playerPrefabs.Array.size
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'racerPrefabs.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1788107693198063407, guid: 9ddf7f2dfb6935c408b9277763b77f2a, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'racerPrefabs.Array.data[1]'
+      value: 
+      objectReference: {fileID: 6606110324176124890, guid: 1cec3df4683466246b24ecd65b55520f, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'racerPrefabs.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1788107693198063407, guid: 9ddf7f2dfb6935c408b9277763b77f2a, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'racerPrefabs.Array.data[3]'
+      value: 
+      objectReference: {fileID: 6606110324176124890, guid: 1cec3df4683466246b24ecd65b55520f, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'racerPrefabs.Array.data[4]'
+      value: 
+      objectReference: {fileID: 6194091495828986802, guid: 78d099de00358d447a1a60c9bd7ae79e, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3401152097935647386, guid: 4ea3612b650f3174a92e08c3a2287dde, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2713213277308613154, guid: 1cd8beb6ee1f934458ce77ea552fd7a9, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[2]'
+      value: 
+      objectReference: {fileID: 5548045440871331386, guid: cd565c652471d1f40b1d3c410d5f69d8, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[3]'
+      value: 
+      objectReference: {fileID: 4253605607530112032, guid: 37575802dc780654a922397bf1ae23e1, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[4]'
+      value: 
+      objectReference: {fileID: 1083236875451440490, guid: a46242e45426e41448d77e9280587176, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[5]'
+      value: 
+      objectReference: {fileID: 6125128373959176616, guid: 80a61009ee8dd314dba2c365e7a1c3b0, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[6]'
+      value: 
+      objectReference: {fileID: 7581530566938026104, guid: 8606141f84f72dd499b4cf8304e9bd0a, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[7]'
+      value: 
+      objectReference: {fileID: 4846859938781701030, guid: 03e6aae505742314e8d5c18010076e55, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[8]'
+      value: 
+      objectReference: {fileID: 4143642454564869634, guid: 2970ffb242ae9274ba280ed480f24ed9, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[9]'
+      value: 
+      objectReference: {fileID: 1619027859683133444, guid: a3c491d9b283b0a4dbd2d3a9247fc766, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[10]'
+      value: 
+      objectReference: {fileID: 1966245504804062835, guid: 749b3092ee3784040a21261cc4917a6f, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[11]'
+      value: 
+      objectReference: {fileID: 2180475988282898820, guid: 47dae1b0a91e0ea41ba2a2c4b70dfc80, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[12]'
+      value: 
+      objectReference: {fileID: 8150595440901529615, guid: 556f6684271102b40b60130a31550471, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[13]'
+      value: 
+      objectReference: {fileID: 4417045437196530947, guid: 7a371e5be57dfe14ea61ca5bac201e40, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[14]'
+      value: 
+      objectReference: {fileID: 4289123565299030175, guid: 5b2fe557ea6055745982c7576d20025f, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[15]'
+      value: 
+      objectReference: {fileID: 6242764752392117343, guid: e5aa70441370eab4fb1f370027621141, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[16]'
+      value: 
+      objectReference: {fileID: 3165643199044974698, guid: 51231ee97ae35324a877356fcca8ecf5, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[17]'
+      value: 
+      objectReference: {fileID: 5541452448706953224, guid: ebd7ebdefed9d554aa08476c859fc8f9, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[18]'
+      value: 
+      objectReference: {fileID: 3711838523369352139, guid: b921985b0986f634d8027111959accf7, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[19]'
+      value: 
+      objectReference: {fileID: 1198449364793980742, guid: f31180421b035b6469e3e478e1966382, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[20]'
+      value: 
+      objectReference: {fileID: 5959036623570936878, guid: 665d664c6a8b033468d286a6060f47ee, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[21]'
+      value: 
+      objectReference: {fileID: 4012719225964879006, guid: 21c057666eb6d40428c3f47a690ee9d4, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[22]'
+      value: 
+      objectReference: {fileID: 3802004639967940012, guid: a077a13939093e646b5ba21d850d227c, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[23]'
+      value: 
+      objectReference: {fileID: 90873324960436112, guid: e4aa91369d082ab46a8232c91b263ca8, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[24]'
+      value: 
+      objectReference: {fileID: 1996582198898837825, guid: 8df7b0e8e0a5702419afb465d23ea1fb, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[25]'
+      value: 
+      objectReference: {fileID: 6800113200636528136, guid: f829e5360dc218944abceaeafe618f97, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[26]'
+      value: 
+      objectReference: {fileID: 8736273159604242796, guid: 13b2440b497e62a4cbb3efb365ceaf53, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[27]'
+      value: 
+      objectReference: {fileID: 4778173327380930279, guid: 058469fc9f6f76f428199fdc158deacb, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[28]'
+      value: 
+      objectReference: {fileID: 3396710640581378345, guid: ab8a872c499d65a48bb6519149fb1249, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
+      propertyPath: 'playerPrefabs.Array.data[29]'
+      value: 
+      objectReference: {fileID: 5741787595025582548, guid: 04afc23fa467f9e4296dadb7cca092b9, type: 3}
+    - target: {fileID: 5468760782498716512, guid: 19ed43ac2e5ddd844a1690be66a74189, type: 3}
       propertyPath: 'spawnPositions.Array.data[0]'
       value: 
       objectReference: {fileID: 4436338967715088736}
